@@ -1,7 +1,8 @@
 {
   "builders": [
     "paketobuildpacks/builder-jammy-buildpackless-base",
-    "paketobuildpacks/ubuntu-noble-builder-buildpackless"
+    "paketobuildpacks/ubuntu-noble-builder-buildpackless",
+    "paketobuildpacks/ubuntu-resolute-builder-buildpackless"
   ],
   "build-plan": "github.com/paketo-community/build-plan"
 }
